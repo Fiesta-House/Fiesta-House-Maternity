@@ -2,6 +2,7 @@
 // Each package gets a unique, visually distinct color
 
 export const PACKAGE_COLORS: Record<string, string> = {
+    'THE AURA': '#14B8A6',     // Teal
     'THE BLOOM': '#10B981',    // Green
     'THE MUSE': '#3B82F6',     // Blue
     'THE ICON': '#8B5CF6',     // Purple
@@ -10,6 +11,7 @@ export const PACKAGE_COLORS: Record<string, string> = {
     'THE EMPRESS': '#EF4444',   // Red/Burgundy (Signature/Most Loved)
     'THE GODDESS': '#6366F1',   // Indigo/Royal Flagship
     // Title Case variations
+    'The Aura': '#14B8A6',
     'The Bloom': '#10B981',
     'The Muse': '#3B82F6',
     'The Icon': '#8B5CF6',
